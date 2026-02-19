@@ -1,5 +1,5 @@
 import { getGT } from "gt-next/server";
-import { LocaleSelector } from "gt-next";
+import { LocaleSelector, T } from "gt-next";
 import ClientStrings from "@/components/ClientStrings";
 import LanguageBadge from "@/components/LanguageBadge";
 
@@ -29,7 +29,7 @@ export default async function Home() {
             </a>
             <span className="text-neutral-700">/</span>
             <h1 className="text-sm font-semibold text-neutral-100">
-              String Translation
+              {gt("String Translation")}
             </h1>
           </div>
           <div className="flex items-center gap-3">
@@ -57,12 +57,14 @@ export default async function Home() {
       <main className="max-w-3xl mx-auto px-6 py-12">
         <div className="mb-12">
           <h2 className="text-2xl font-semibold text-neutral-100 mb-3">
-            Server and client string translation
+            {gt("Server and client string translation")}
           </h2>
           <p className="text-base text-neutral-400 max-w-xl leading-relaxed mb-4">
-            This demo shows two ways to translate strings in a Next.js app with
-            gt-next: getGT on the server and useGT on the client. Switch
-            languages to see both in action.
+            <T>
+              This demo shows two ways to translate strings in a Next.js app with
+              gt-next: getGT on the server and useGT on the client. Switch
+              languages to see both in action.
+            </T>
           </p>
           <LanguageBadge />
         </div>
@@ -72,19 +74,21 @@ export default async function Home() {
           <div className="bg-neutral-900 rounded-xl border border-neutral-800 p-6 space-y-4">
             <div className="flex items-center gap-3 flex-wrap">
               <h2 className="text-base font-semibold text-neutral-100">
-                Server-side strings
+                {gt("Server-side strings")}
               </h2>
               <span className="px-2 py-0.5 text-xs font-mono rounded-full bg-emerald-950 text-emerald-400 border border-emerald-800">
                 getGT
               </span>
             </div>
             <p className="text-xs text-neutral-500 leading-relaxed">
-              These strings are translated at request time on the server using{" "}
-              <code className="text-emerald-400 text-xs bg-emerald-950 px-1.5 py-0.5 rounded">
-                getGT
-              </code>
-              . The server reads the current locale and returns pre-translated
-              text. No JavaScript is sent to the client for these.
+              <T>
+                These strings are translated at request time on the server using{" "}
+                <code className="text-emerald-400 text-xs bg-emerald-950 px-1.5 py-0.5 rounded">
+                  getGT
+                </code>
+                . The server reads the current locale and returns pre-translated
+                text. No JavaScript is sent to the client for these.
+              </T>
             </p>
             <div className="space-y-2">
               <div className="bg-neutral-950 rounded-lg px-4 py-3 text-neutral-100 text-lg font-medium border border-neutral-800">
@@ -107,7 +111,7 @@ export default async function Home() {
           {/* Comparison card */}
           <div className="rounded-xl border border-neutral-800 bg-neutral-900 p-6 space-y-3">
             <h2 className="text-base font-semibold text-neutral-100">
-              When to use each
+              {gt("When to use each")}
             </h2>
             <div className="text-sm text-neutral-400 space-y-3 leading-relaxed">
               <div className="flex gap-3">
@@ -115,8 +119,8 @@ export default async function Home() {
                   getGT
                 </span>
                 <p>
-                  {feature1} Best for static content, metadata, and any text
-                  that does not depend on client-side state.
+                  {feature1}{" "}
+                  {gt("Best for static content, metadata, and any text that does not depend on client-side state.")}
                 </p>
               </div>
               <div className="flex gap-3">
@@ -124,8 +128,8 @@ export default async function Home() {
                   useGT
                 </span>
                 <p>
-                  {feature2} Best for interactive UI, dynamic labels, and
-                  anything inside a client component.
+                  {feature2}{" "}
+                  {gt("Best for interactive UI, dynamic labels, and anything inside a client component.")}
                 </p>
               </div>
               <p className="text-neutral-500 italic text-xs">

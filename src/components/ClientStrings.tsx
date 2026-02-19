@@ -23,19 +23,14 @@ export default function ClientStrings() {
     <div className="bg-neutral-900 rounded-xl border border-neutral-800 p-6 space-y-4">
       <div className="flex items-center gap-3 flex-wrap">
         <h2 className="text-base font-semibold text-neutral-100">
-          Client-side strings
+          {gt("Client-side strings")}
         </h2>
         <span className="px-2 py-0.5 text-xs font-mono rounded-full bg-sky-950 text-sky-400 border border-sky-800">
           useGT
         </span>
       </div>
       <p className="text-xs text-neutral-500 leading-relaxed">
-        These strings are translated in the browser using{" "}
-        <code className="text-sky-400 text-xs bg-sky-950 px-1.5 py-0.5 rounded">
-          useGT
-        </code>
-        . The hook reads translations from the client bundle, making it
-        suitable for interactive components.
+        {gt("These strings are translated in the browser using useGT. The hook reads translations from the client bundle, making it suitable for interactive components.")}
       </p>
       <div className="flex gap-0.5 bg-neutral-800 rounded-lg p-0.5">
         {[0, 1, 2].map((i) => (

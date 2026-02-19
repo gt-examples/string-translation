@@ -1,10 +1,29 @@
 {
-  "01c7634722a9d03e": "Ambos enfoques generan texto completamente localizado.",
-  "02be27d1ecdca114": "El idioma actual se ha detectado automáticamente.",
-  "59cc1d9cdf36ad42": "Los componentes de servidor pueden traducir cadenas en tiempo de solicitud.",
-  "5ae6c5142a733339": "Hola, bienvenido a la demo de traducción de cadenas de texto.",
-  "6b402728b65cd7ea": "Este texto se traduce en el lado del cliente usando useGT.",
-  "a395c9af242c97dd": "Puedes cambiar el idioma usando el selector de arriba.",
-  "adf3454f62607ddb": "Esta frase se tradujo en el lado del servidor usando getGT.",
-  "f19f602be00f70fc": "Los componentes de cliente pueden traducir cadenas en el navegador."
+  "01c7634722a9d03e": "Ambos enfoques generan texto totalmente localizado.",
+  "02be27d1ecdca114": "El idioma actual se detectó automáticamente.",
+  "09a101c793c3914e": "Cadenas del lado del cliente",
+  "330f6a4ef68ea21a": "Cuándo usar cada enfoque",
+  "4545b6ada461b4ec": "Idioma actual:",
+  "4dacbdd27128ff4b": "Traducción de cadenas en el servidor y en el cliente",
+  "4f1c631b52fb2e20": "Cadenas del lado del servidor",
+  "59cc1d9cdf36ad42": "Los componentes del servidor pueden traducir cadenas en tiempo de petición.",
+  "5ae6c5142a733339": "Hola, bienvenido a esta demostración de traducción de cadenas.",
+  "6b402728b65cd7ea": "Este texto se traduce en el cliente mediante useGT.",
+  "6e4ba56c02345e25": "Ideal para UI interactiva, etiquetas dinámicas y cualquier contenido dentro de un componente de cliente.",
+  "706ee68df1def3e9": [
+    "Estas cadenas se traducen en el momento de la solicitud en el servidor usando ",
+    {
+      "c": "getGT",
+      "i": 1,
+      "t": "code"
+    },
+    ". El servidor lee el locale actual y devuelve el texto previamente traducido. No se envía JavaScript al cliente para estas."
+  ],
+  "7e9e7fd33471b2cd": "Ideal para contenido estático, metadatos y cualquier texto que no dependa del estado del cliente.",
+  "9f25e147993bebcc": "Esta demo muestra dos formas de traducir cadenas en una aplicación Next.js con gt-next: getGT en el servidor y useGT en el cliente. Cambia de idioma para ver ambas en acción.",
+  "a2c03c0108c32feb": "Traducción de cadenas",
+  "a395c9af242c97dd": "Puedes cambiar de idioma usando el selector de idioma de arriba.",
+  "adf3454f62607ddb": "Esta frase se tradujo en el servidor usando getGT.",
+  "e940f0826f74cb64": "Estas cadenas se traducen en el navegador mediante useGT. El hook lee las traducciones del paquete del cliente, por lo que es adecuado para componentes interactivos.",
+  "f19f602be00f70fc": "Los componentes del cliente pueden traducir cadenas en el navegador."
 }
