@@ -1,0 +1,10 @@
+{
+  "01c7634722a9d03e": "Les deux approches permettent d’obtenir un texte entièrement localisé.",
+  "02be27d1ecdca114": "La langue en cours a été détectée automatiquement.",
+  "59cc1d9cdf36ad42": "Les composants serveur peuvent traduire des chaînes au moment de la requête.",
+  "5ae6c5142a733339": "Bonjour, bienvenue dans la démo de traduction de chaînes.",
+  "6b402728b65cd7ea": "Ce texte est traduit côté client à l’aide de useGT.",
+  "a395c9af242c97dd": "Vous pouvez changer de langue à l’aide du sélecteur ci-dessus.",
+  "adf3454f62607ddb": "Cette phrase a été traduite côté serveur à l’aide de getGT.",
+  "f19f602be00f70fc": "Les composants client peuvent traduire des chaînes dans le navigateur."
+}
